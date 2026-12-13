@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.bridge-state/
+.DS_Store
+.env
+*.zip
+dist/
+build/
+tmp/
